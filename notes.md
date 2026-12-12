@@ -1,2 +1,2 @@
 # Git Workflow Practice
-Line 1: initial base line
+Line 1: updated on main branch
